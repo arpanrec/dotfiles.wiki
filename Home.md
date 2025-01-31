@@ -22,7 +22,7 @@ bash <(curl -sSL --connect-timeout 10 --max-time 10 \
 
 ## Scripts
 
-* [Debian Cloudinit - debian-cloudinit.sh](/docs/.script.d/debian-cloudinit.md)
+* [Debian Cloudinit - debian-cloudinit.sh](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit)
 * [Server Workspace - server-workspace.sh](/docs/.script.d/server-workspace.md)
 * [Linode Stack Script - linode-stack-script.sh](/docs/.script.d/linode-stack-script.md)
 
