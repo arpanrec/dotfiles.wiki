@@ -21,7 +21,7 @@ Variables from Linode:
 * `LINODE_RAM`: Example: `2048`
 * `LINODE_DATACENTERID`: Example: `14`
 
-## Linode Stack Script
+## Script
 
 ```bash
 #!/usr/bin/env bash
