@@ -1,4 +1,4 @@
-# [Linode Stack Script]
+# Linode Stack Script
 
 [Public Script: 1164660](https://cloud.linode.com/stackscripts/1164660)
 

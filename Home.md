@@ -13,7 +13,7 @@ In this repository, you'll find my personal dotfiles for various applications an
 * SSH: [.ssh/config](/.ssh/config)
 * And more...
 
-## [Installation]
+## Installation
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
