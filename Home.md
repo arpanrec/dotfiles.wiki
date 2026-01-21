@@ -17,7 +17,7 @@ In this repository, you'll find my personal dotfiles for various applications an
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/dot-install)
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/install-dotfiles)
 ```
 
 ## Scripts
