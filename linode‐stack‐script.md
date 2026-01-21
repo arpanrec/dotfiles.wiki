@@ -4,7 +4,7 @@
 
 Specific script for Linode to set up a new machine using [debian-cloudinit](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit) script.
 It also adds itself to root crontab to run on every day.
-Every time it will pull the script from [GitHub](https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.script.d/linode-stack-script.sh).
+Every time it will pull the script from [GitHub](https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/linode-stack-script).
 
 Variables:
 
@@ -34,7 +34,7 @@ set -euo pipefail
 # <udf name="CLOUD_INIT_WEB_SERVER_FQDN" label="Web server fully qualified domain name" example="example.com" default=""/>
 
 /bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.script.d/linode-stack-script.sh) |
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/linode-stack-script) |
     tee -a /root/linode-stack-script.log
 
 ```

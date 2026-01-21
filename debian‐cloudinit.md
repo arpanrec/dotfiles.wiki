@@ -17,7 +17,7 @@ Variables:
 * `CLOUD_INIT_INSTALL_DOCKER` : Install docker. Default `false`.
 
 * `NEBULA_TMP_DIR` : Directory to clone the ansible playbook. Default `/tmp/cloudinit`.
-* `NEBULA_VERSION` : Version of the nebula playbook to be used. Default `1.14.55`.
+* `NEBULA_VERSION` : Version of the nebula playbook to be used. Default `1.14.56`.
 * `NEBULA_VENV_DIR` : Directory to create the ansible virtual environment. Default `${NEBULA_TMP_DIR}/venv`.
 * `NEBULA_CLOUD_INIT_AUTHORIZED_KEYS_FILE` : Authorized keys file for the user. Default `${NEBULA_TMP_DIR}/authorized_keys`.
 * `NEBULA_REQUIREMENTS_FILE` : Ansible requirements file. Default `${NEBULA_TMP_DIR}/requirements.yml`.
@@ -29,7 +29,7 @@ Variables:
 
 ```bash
 CLOUD_INIT_DOMAIN=arpanrec.com sudo -E -H -u root bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.script.d/debian-cloudinit.sh)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
 ```
 
 or for development machine
@@ -37,7 +37,7 @@ or for development machine
 ```bash
 CLOUD_INIT_IS_DEV_MACHINE=true CLOUD_INIT_INSTALL_DOCKER=true sudo -E -H -u root \
     bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.script.d/debian-cloudinit.sh)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
 ```
 
 or for development machine with a domain
@@ -45,5 +45,5 @@ or for development machine with a domain
 ```bash
 CLOUD_INIT_DOMAIN=blr-home.arpanrec.com CLOUD_INIT_IS_DEV_MACHINE=true CLOUD_INIT_INSTALL_DOCKER=true sudo -E -H -u root \
     bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.script.d/debian-cloudinit.sh)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
 ```
