@@ -1,7 +1,7 @@
 # Setup Debian
 
 Bootstrap a Debian machine with a user and some basic tools using [cloudinit playbook](https://github.com/arpanrec/arpanrec.nebula/blob/main/playbooks/cloudinit.md).
-And then set up the user workspace using [setup-workspace](./setup-workspace.md)
+And then set up the user workspace using [setup-workspace](https://github.com/arpanrec/dotfiles/wiki/setup-workspace)
 
 Any variable ends with `_FILE` will be written to a file and the directory will be created if it does not exist, also ownership will be changed to the root user.
 Variables:
