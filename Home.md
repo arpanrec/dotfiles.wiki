@@ -22,6 +22,6 @@ bash <(curl -sSL --connect-timeout 10 --max-time 10 \
 
 ## Scripts
 
-* [Debian Cloudinit - setup-debian.sh](https://github.com/arpanrec/dotfiles/wiki/setup-debian)
-* [Server Workspace - setup-workspace.sh](https://github.com/arpanrec/dotfiles/wiki/setup-workspace)
+* [Setup Debian - setup-debian.sh](https://github.com/arpanrec/dotfiles/wiki/setup-debian)
+* [Set up Workspace - setup-workspace.sh](https://github.com/arpanrec/dotfiles/wiki/setup-workspace)
 * [Linode Stack Script - linode-stack-script.sh](https://github.com/arpanrec/dotfiles/wiki/linode-stack-script)
