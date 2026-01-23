@@ -16,13 +16,13 @@ Setup workspace for development using [server workspace playbook](https://github
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/server-workspace)
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/setup-workspace)
 ```
 
 For custom/silent install tags, extra-vars are optional
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/server-workspace) \
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/setup-workspace) \
     --tags all,code --extra-vars='pv_ua_nodejs_version=16 pv_ua_code_version=1.64.2'
 ```

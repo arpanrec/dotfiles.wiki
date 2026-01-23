@@ -2,7 +2,7 @@
 
 [Public Script: 1164660](https://cloud.linode.com/stackscripts/1164660)
 
-Specific script for Linode to set up a new machine using [debian-cloudinit](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit) script.
+Specific script for Linode to set up a new machine using [setup-debian](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit) script.
 It also adds itself to root crontab to run on every day.
 Every time it will pull the script from [GitHub](https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/linode-stack-script).
 

@@ -1,7 +1,7 @@
 # Debian Cloudinit
 
 Bootstrap a Debian machine with a user and some basic tools using [cloudinit playbook](https://github.com/arpanrec/arpanrec.nebula/blob/main/playbooks/cloudinit.md).
-And then setup user workspace using [server-workspace](/docs/.script.d/server-workspace.md)
+And then setup user workspace using [setup-workspace](/docs/.script.d/setup-workspace.md)
 
 Any variable ends with `_FILE` will be written to a file and the directory will be created if it does not exist, also ownership will be changed to the root user.
 Variables:
@@ -29,7 +29,7 @@ Variables:
 
 ```bash
 CLOUD_INIT_DOMAIN=arpanrec.com sudo -E -H -u root bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/setup-debian)'
 ```
 
 or for development machine
@@ -37,7 +37,7 @@ or for development machine
 ```bash
 CLOUD_INIT_IS_DEV_MACHINE=true CLOUD_INIT_INSTALL_DOCKER=true sudo -E -H -u root \
     bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/setup-debian)'
 ```
 
 or for development machine with a domain
@@ -45,5 +45,5 @@ or for development machine with a domain
 ```bash
 CLOUD_INIT_DOMAIN=blr-home.arpanrec.com CLOUD_INIT_IS_DEV_MACHINE=true CLOUD_INIT_INSTALL_DOCKER=true sudo -E -H -u root \
     bash -c '/bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/debian-cloudinit)'
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/setup-debian)'
 ```

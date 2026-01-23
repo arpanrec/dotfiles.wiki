@@ -8,9 +8,9 @@ Dotfiles are configuration files in Linux that start with a dot (e.g. `.bashrc`,
 They are used to customize and configure your system and applications.
 In this repository, you'll find my personal dotfiles for various applications and tools, including:
 
-* Bash: [.bashrc](/.bashrc), [.bash_profile](/.bash_profile)
-* Zsh: [.zshrc](/.zshrc), [.p10k.zsh](/.p10k.zsh)
-* SSH: [.ssh/config](/.ssh/config)
+* Bash: `.bashrc`, `.bash_profile`
+* Zsh: `.zshrc`, `.p10k.zsh`
+* SSH: `.ssh/config`
 * And more...
 
 ## Installation
@@ -22,6 +22,6 @@ bash <(curl -sSL --connect-timeout 10 --max-time 10 \
 
 ## Scripts
 
-* [Debian Cloudinit - debian-cloudinit.sh](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit)
-* [Server Workspace - server-workspace.sh](https://github.com/arpanrec/dotfiles/wiki/server%E2%80%90workspace)
+* [Debian Cloudinit - setup-debian.sh](https://github.com/arpanrec/dotfiles/wiki/debian%E2%80%90cloudinit)
+* [Server Workspace - setup-workspace.sh](https://github.com/arpanrec/dotfiles/wiki/server%E2%80%90workspace)
 * [Linode Stack Script - linode-stack-script.sh](https://github.com/arpanrec/dotfiles/wiki/linode%E2%80%90stack%E2%80%90script)
