@@ -13,11 +13,13 @@ In this repository, you'll find my personal dotfiles for various applications an
 * SSH: `.ssh/config`
 * And more...
 
+Assets are present in [assets branch](https://github.com/arpanrec/dotfiles/tree/assets)
+
 ## Installation
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/install-dotfiles)
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/assets/install-dotfiles)
 ```
 
 ## Scripts
