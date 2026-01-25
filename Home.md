@@ -19,7 +19,7 @@ Assets are present in [assets branch](https://github.com/arpanrec/dotfiles/tree/
 
 ```bash
 bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/assets/install-dotfiles)
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/assets/install-dotfiles.sh)
 ```
 
 ## Scripts
