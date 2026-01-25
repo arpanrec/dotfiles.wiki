@@ -4,7 +4,7 @@
 
 Specific script for Linode to set up a new machine using [setup-debian](https://github.com/arpanrec/dotfiles/wiki/setup-debian) script.
 It also adds itself to root crontab to run on every day.
-Every time it will pull the script from [GitHub](https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/linode-stack-script).
+Every time it will pull the script from [GitHub](https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/share/scripts/debian/linode-stack-script.sh).
 
 Variables:
 
@@ -34,7 +34,7 @@ set -euo pipefail
 # <udf name="CLOUD_INIT_WEB_SERVER_FQDN" label="Web server fully qualified domain name" example="example.com" default=""/>
 
 /bin/bash <(curl -sSL --connect-timeout 10 --max-time 10 \
-    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/bin/linode-stack-script) |
+    https://raw.githubusercontent.com/arpanrec/dotfiles/refs/heads/main/.local/share/scripts/debian/linode-stack-script.sh) |
     tee -a /root/linode-stack-script.log
 
 ```
